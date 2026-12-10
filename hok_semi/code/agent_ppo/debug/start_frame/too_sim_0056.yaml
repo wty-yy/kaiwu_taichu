@@ -1,0 +1,56 @@
+'0':
+  player_id: 7
+  camp: 1
+  feature: type=float64, shape=(0,)
+  legal_action: type=float64, shape=(184,)
+  sub_action_mask:
+    '0': type=float64, shape=(6,)
+    '1': type=float64, shape=(6,)
+    '2': type=float64, shape=(6,)
+    '3': type=float64, shape=(6,)
+    '4': type=float64, shape=(6,)
+    '5': type=float64, shape=(6,)
+    '6': type=float64, shape=(6,)
+    '7': type=float64, shape=(6,)
+    '8': type=float64, shape=(6,)
+    '9': type=float64, shape=(6,)
+    '10': type=float64, shape=(6,)
+    '11': type=float64, shape=(6,)
+  score: type=int64, shape=(1,)
+  frame_state:
+    frame_no: 56
+    hero_states: type=object, shape=(2,)
+    npc_states: type=object, shape=(6,)
+    bullets: type=float64, shape=(0,)
+    cakes: type=float64, shape=(0,)
+    frame_action:
+      dead_action: type=float64, shape=(0,)
+    map_state: true
+'1':
+  player_id: 13
+  camp: 2
+  feature: type=float64, shape=(0,)
+  legal_action: type=float64, shape=(184,)
+  sub_action_mask:
+    '0': type=float64, shape=(6,)
+    '1': type=float64, shape=(6,)
+    '2': type=float64, shape=(6,)
+    '3': type=float64, shape=(6,)
+    '4': type=float64, shape=(6,)
+    '5': type=float64, shape=(6,)
+    '6': type=float64, shape=(6,)
+    '7': type=float64, shape=(6,)
+    '8': type=float64, shape=(6,)
+    '9': type=float64, shape=(6,)
+    '10': type=float64, shape=(6,)
+    '11': type=float64, shape=(6,)
+  score: type=int64, shape=(1,)
+  frame_state:
+    frame_no: 56
+    hero_states: type=object, shape=(2,)
+    npc_states: type=object, shape=(6,)
+    bullets: type=float64, shape=(0,)
+    cakes: type=float64, shape=(0,)
+    frame_action:
+      dead_action: type=float64, shape=(0,)
+    map_state: true

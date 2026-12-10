@@ -1,0 +1,52 @@
+{
+  "0": {
+    "frame_state": {
+      "frame_no": 56,
+      "hero_states": "type=object, shape=(6,)",
+      "npc_states": "type=object, shape=(8,)",
+      "bullets": "type=float64, shape=(0,)",
+      "cakes": "type=float64, shape=(0,)",
+      "equip_infos": "type=float64, shape=(0,)",
+      "frame_action": {
+        "dead_action": "type=float64, shape=(0,)"
+      },
+      "monster_spawn_infos": "type=object, shape=(14,)",
+      "collaboration_state": {
+        "max_duration": 300,
+        "micro_cd": 100,
+        "macro_cd": 0,
+        "micro_state": "type=float64, shape=(0,)",
+        "macro_state": "type=float64, shape=(0,)",
+        "micro_last": "type=object, shape=(3,)",
+        "macro_last": "type=float64, shape=(0,)"
+      }
+    },
+    "heroes": "type=object, shape=(3,)",
+    "official_model_info": "type=float64, shape=(0,)"
+  },
+  "1": {
+    "frame_state": {
+      "frame_no": 56,
+      "hero_states": "type=object, shape=(6,)",
+      "npc_states": "type=object, shape=(8,)",
+      "bullets": "type=float64, shape=(0,)",
+      "cakes": "type=float64, shape=(0,)",
+      "equip_infos": "type=float64, shape=(0,)",
+      "frame_action": {
+        "dead_action": "type=float64, shape=(0,)"
+      },
+      "monster_spawn_infos": "type=object, shape=(14,)",
+      "collaboration_state": {
+        "max_duration": 300,
+        "micro_cd": 100,
+        "macro_cd": 0,
+        "micro_state": "type=float64, shape=(0,)",
+        "macro_state": "type=float64, shape=(0,)",
+        "micro_last": "type=object, shape=(3,)",
+        "macro_last": "type=float64, shape=(0,)"
+      }
+    },
+    "heroes": "type=object, shape=(3,)",
+    "official_model_info": "type=float64, shape=(0,)"
+  }
+}

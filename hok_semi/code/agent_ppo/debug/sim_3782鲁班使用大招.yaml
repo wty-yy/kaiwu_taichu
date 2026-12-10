@@ -1,0 +1,1989 @@
+'0':
+  player_id: 6
+  camp: 1
+  feature: type=float64, shape=(0,)
+  legal_action: type=float64, shape=(184,)
+  sub_action_mask:
+    '0': type=float64, shape=(6,)
+    '1': type=float64, shape=(6,)
+    '2': type=float64, shape=(6,)
+    '3': type=float64, shape=(6,)
+    '4': type=float64, shape=(6,)
+    '5': type=float64, shape=(6,)
+    '6': type=float64, shape=(6,)
+    '7': type=float64, shape=(6,)
+    '8': type=float64, shape=(6,)
+    '9': type=float64, shape=(6,)
+    '10': type=float64, shape=(6,)
+    '11': type=float64, shape=(6,)
+  score: type=int64, shape=(1,)
+  frame_state:
+    frame_no: 3782
+    hero_states:
+    - player_id: 31
+      config_id: 112
+      runtime_id: 6
+      actor_type: 0
+      sub_type: 0
+      camp: 1
+      behav_mode: 11
+      location:
+        x: 406
+        y: 48
+        z: 344
+      forward:
+        x: -694
+        y: 0
+        z: -720
+      hp: 4045
+      max_hp: 4045
+      abilities: type=bool, shape=(46,)
+      attack_range: 10000
+      attack_target: 0
+      kill_income: 227
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 7000
+      phy_atk: 231
+      phy_def: 248
+      mgc_atk: 0
+      mgc_def: 75
+      mov_spd: 4200
+      atk_spd: 2900
+      ep: 622
+      max_ep: 722
+      hp_recover: 47
+      ep_recover: 19
+      phy_armor_hurt: 64
+      mgc_armor_hurt: 0
+      crit_rate: 1600
+      crit_effe: 10000
+      phy_vamp: 2400
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      skill_state:
+        slot_states:
+        - configId: 11204
+          slot_type: 0
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 693
+          usedTimes: 85
+          hitHeroTimes: 31
+          succUsedInFrame: 0
+          nextConfigID: 11204
+          comboEffectTime: 0
+        - configId: 11210
+          slot_type: 1
+          level: 2
+          usable: false
+          cooldown: 0
+          cooldown_max: 7000
+          usedTimes: 1
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 11230
+          slot_type: 2
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 15000
+          usedTimes: 1
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 11220
+          slot_type: 3
+          level: 1
+          usable: false
+          cooldown: 29802
+          cooldown_max: 30000
+          usedTimes: 1
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90003
+          slot_type: 5
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 1
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 80110
+          slot_type: 6
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90005
+          slot_type: 7
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 0
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+      equip_state:
+        equips:
+        - configId: 1421
+          buyPrice: 710
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 1114
+          buyPrice: 290
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 1129
+          buyPrice: 880
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+      buff_state:
+        buff_skills:
+        - configId: 112890
+          times: 0
+          startTime: 0
+        - configId: 112001
+          times: 0
+          startTime: 33
+        - configId: 914210
+          times: 0
+          startTime: 43626
+        - configId: 914211
+          times: 0
+          startTime: 43626
+        - configId: 911290
+          times: 0
+          startTime: 118668
+        - configId: 112046
+          times: 0
+          startTime: 124641
+        - configId: 112047
+          times: 0
+          startTime: 124641
+        - configId: 112048
+          times: 0
+          startTime: 124641
+        - configId: 112044
+          times: 0
+          startTime: 124641
+        - configId: 112045
+          times: 0
+          startTime: 124773
+        buff_marks: type=float64, shape=(0,)
+      level: 4
+      exp: 70
+      money: 176
+      revive_time: 0
+      kill_cnt: 3
+      dead_cnt: 0
+      assist_cnt: 0
+      money_cnt: 2056
+      total_hurt: 22196
+      total_hurt_to_hero: 8815
+      total_be_hurt_by_hero: 0
+      passive_skill:
+      - passive_skillid: 11290
+        cooldown: 0
+      - passive_skillid: 11200
+        cooldown: 0
+      real_cmd: type=float64, shape=(0,)
+      is_in_grass: false
+      take_hurt_infos: type=float64, shape=(0,)
+    - player_id: 32
+      config_id: 133
+      runtime_id: 13
+      actor_type: 0
+      sub_type: 0
+      camp: 2
+      behav_mode: 1
+      location:
+        x: 607
+        y: 48
+        z: -167
+      forward:
+        x: 277
+        y: 0
+        z: -961
+      hp: 0
+      max_hp: 3418
+      abilities: type=bool, shape=(46,)
+      attack_range: 8000
+      attack_target: 0
+      kill_income: 105
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 7000
+      phy_atk: 272
+      phy_def: 112
+      mgc_atk: 0
+      mgc_def: 58
+      mov_spd: 3816
+      atk_spd: 800
+      ep: 535
+      max_ep: 535
+      hp_recover: 41
+      ep_recover: 16
+      phy_armor_hurt: 64
+      mgc_armor_hurt: 0
+      crit_rate: 1600
+      crit_effe: 10000
+      phy_vamp: 640
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      skill_state:
+        slot_states:
+        - configId: 13300
+          slot_type: 0
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 825
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 13310
+          slot_type: 1
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 8000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 13320
+          slot_type: 2
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 14000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 13330
+          slot_type: 3
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 24000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90003
+          slot_type: 5
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 80110
+          slot_type: 6
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90005
+          slot_type: 7
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 0
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+      equip_state:
+        equips:
+        - configId: 1121
+          buyPrice: 910
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+      buff_state:
+        buff_skills:
+        - configId: 133001
+          times: 0
+          startTime: 33
+        buff_marks: type=float64, shape=(0,)
+      level: 2
+      exp: 231
+      money: 57
+      revive_time: 3
+      kill_cnt: 0
+      dead_cnt: 3
+      assist_cnt: 0
+      money_cnt: 967
+      total_hurt: 0
+      total_hurt_to_hero: 0
+      total_be_hurt_by_hero: 8815
+      passive_skill:
+      - passive_skillid: 13311
+        cooldown: 0
+      real_cmd: type=float64, shape=(0,)
+      is_in_grass: false
+      take_hurt_infos: type=float64, shape=(0,)
+    npc_states:
+    - config_id: 6801
+      runtime_id: 443
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: -25414
+        y: 48
+        z: -27375
+      forward:
+        x: 762
+        y: 0
+        z: 647
+      hp: 1683
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 0
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6800
+      runtime_id: 439
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: -22700
+        y: 48
+        z: -24974
+      forward:
+        x: 694
+        y: 0
+        z: 720
+      hp: 1847
+      max_hp: 1847
+      abilities: type=bool, shape=(46,)
+      attack_range: 1500
+      attack_target: 0
+      kill_income: 80
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 5500
+      phy_atk: 62
+      phy_def: 180
+      mgc_atk: 62
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6804
+      runtime_id: 334
+      actor_type: 1
+      sub_type: 11
+      camp: 2
+      behav_mode: 1
+      location:
+        x: 4184
+        y: 48
+        z: 7019
+      forward:
+        x: -189
+        y: 0
+        z: -982
+      hp: 0
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 319
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6801
+      runtime_id: 333
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: 3744
+        y: 48
+        z: 2238
+      forward:
+        x: 762
+        y: 0
+        z: 647
+      hp: 1683
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 0
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6804
+      runtime_id: 328
+      actor_type: 1
+      sub_type: 11
+      camp: 2
+      behav_mode: 1
+      location:
+        x: 5144
+        y: 48
+        z: 7024
+      forward:
+        x: -747
+        y: 0
+        z: -665
+      hp: 0
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 319
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6801
+      runtime_id: 327
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: 1856
+        y: 48
+        z: 1936
+      forward:
+        x: 820
+        y: 0
+        z: 573
+      hp: 1683
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 0
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6800
+      runtime_id: 319
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: 4867
+        y: 48
+        z: 6470
+      forward:
+        x: 919
+        y: 0
+        z: 394
+      hp: 1046
+      max_hp: 1847
+      abilities: type=bool, shape=(46,)
+      attack_range: 1500
+      attack_target: 0
+      kill_income: 80
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 5500
+      phy_atk: 62
+      phy_def: 180
+      mgc_atk: 62
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1114
+      runtime_id: 16
+      actor_type: 2
+      sub_type: 24
+      camp: 2
+      behav_mode: 5
+      location:
+        x: 31250
+        y: 0
+        z: 31350
+      forward:
+        x: 707
+        y: 0
+        z: -707
+      hp: 9000
+      max_hp: 9000
+      abilities: type=bool, shape=(46,)
+      attack_range: 12000
+      attack_target: 0
+      kill_income: 0
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 9300
+      phy_atk: 562
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1112
+      runtime_id: 15
+      actor_type: 2
+      sub_type: 21
+      camp: 2
+      behav_mode: 5
+      location:
+        x: 13131
+        y: 0
+        z: 13258
+      forward:
+        x: 707
+        y: 0
+        z: -707
+      hp: 11672
+      max_hp: 12000
+      abilities: type=bool, shape=(46,)
+      attack_range: 8800
+      attack_target: 0
+      kill_income: 50
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8800
+      phy_atk: 480
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1111
+      runtime_id: 14
+      actor_type: 2
+      sub_type: 21
+      camp: 1
+      behav_mode: 5
+      location:
+        x: -13138
+        y: 0
+        z: -12940
+      forward:
+        x: -707
+        y: 0
+        z: 707
+      hp: 12000
+      max_hp: 12000
+      abilities: type=bool, shape=(46,)
+      attack_range: 8800
+      attack_target: 0
+      kill_income: 50
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8800
+      phy_atk: 480
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1113
+      runtime_id: 8
+      actor_type: 2
+      sub_type: 24
+      camp: 1
+      behav_mode: 5
+      location:
+        x: -31310
+        y: 50
+        z: -31120
+      forward:
+        x: 0
+        y: 0
+        z: 1000
+      hp: 9000
+      max_hp: 9000
+      abilities: type=bool, shape=(46,)
+      attack_range: 12000
+      attack_target: 0
+      kill_income: 0
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 9300
+      phy_atk: 562
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 46
+      runtime_id: 7
+      actor_type: 2
+      sub_type: 23
+      camp: 2
+      behav_mode: 5
+      location:
+        x: 45785
+        y: 1120
+        z: 45856
+      forward:
+        x: 0
+        y: 0
+        z: -1000
+      hp: 6000
+      max_hp: 6000
+      abilities: type=bool, shape=(46,)
+      attack_range: 13000
+      attack_target: 0
+      kill_income: 164
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8000
+      phy_atk: 9999
+      phy_def: 0
+      mgc_atk: 0
+      mgc_def: 0
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 44
+      runtime_id: 2
+      actor_type: 2
+      sub_type: 23
+      camp: 1
+      behav_mode: 5
+      location:
+        x: -45396
+        y: 1120
+        z: -45467
+      forward:
+        x: 0
+        y: 0
+        z: 1000
+      hp: 6000
+      max_hp: 6000
+      abilities: type=bool, shape=(46,)
+      attack_range: 13000
+      attack_target: 0
+      kill_income: 164
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8000
+      phy_atk: 9999
+      phy_def: 0
+      mgc_atk: 0
+      mgc_def: 0
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    bullets:
+    - runtime_id: 445
+      camp: 1
+      source_actor: 6
+      slot_type: 3
+      skill_id: 0
+      location:
+        x: -805
+        y: 48
+        z: -911
+    cakes:
+    - configId: 5
+      collider:
+        location:
+          x: 15340
+          y: 48
+          z: 15100
+        radius: 0
+    - configId: 5
+      collider:
+        location:
+          x: -15220
+          y: 48
+          z: -15120
+        radius: 0
+    frame_action:
+      dead_action: type=float64, shape=(0,)
+    map_state: true
+'1':
+  player_id: 13
+  camp: 2
+  feature: type=float64, shape=(0,)
+  legal_action: type=float64, shape=(184,)
+  sub_action_mask:
+    '0': type=float64, shape=(6,)
+    '1': type=float64, shape=(6,)
+    '2': type=float64, shape=(6,)
+    '3': type=float64, shape=(6,)
+    '4': type=float64, shape=(6,)
+    '5': type=float64, shape=(6,)
+    '6': type=float64, shape=(6,)
+    '7': type=float64, shape=(6,)
+    '8': type=float64, shape=(6,)
+    '9': type=float64, shape=(6,)
+    '10': type=float64, shape=(6,)
+    '11': type=float64, shape=(6,)
+  score: type=int64, shape=(1,)
+  frame_state:
+    frame_no: 3782
+    hero_states:
+    - player_id: 31
+      config_id: 112
+      runtime_id: 6
+      actor_type: 0
+      sub_type: 0
+      camp: 1
+      behav_mode: 11
+      location:
+        x: 406
+        y: 48
+        z: 344
+      forward:
+        x: -694
+        y: 0
+        z: -720
+      hp: 4045
+      max_hp: 4045
+      abilities: type=bool, shape=(46,)
+      attack_range: 10000
+      attack_target: 0
+      kill_income: 227
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 7000
+      phy_atk: 231
+      phy_def: 248
+      mgc_atk: 0
+      mgc_def: 75
+      mov_spd: 4200
+      atk_spd: 2900
+      ep: 622
+      max_ep: 722
+      hp_recover: 47
+      ep_recover: 19
+      phy_armor_hurt: 64
+      mgc_armor_hurt: 0
+      crit_rate: 1600
+      crit_effe: 10000
+      phy_vamp: 2400
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      skill_state:
+        slot_states:
+        - configId: 11204
+          slot_type: 0
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 693
+          usedTimes: 85
+          hitHeroTimes: 31
+          succUsedInFrame: 0
+          nextConfigID: 11204
+          comboEffectTime: 0
+        - configId: 11210
+          slot_type: 1
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 7000
+          usedTimes: 1
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 11230
+          slot_type: 2
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 15000
+          usedTimes: 1
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 11220
+          slot_type: 3
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 30000
+          usedTimes: 1
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90003
+          slot_type: 5
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 1
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 80110
+          slot_type: 6
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90005
+          slot_type: 7
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 0
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+      equip_state:
+        equips:
+        - configId: 1421
+          buyPrice: 710
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 1114
+          buyPrice: 290
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 1129
+          buyPrice: 880
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+      buff_state:
+        buff_skills:
+        - configId: 112890
+          times: 0
+          startTime: 0
+        - configId: 112001
+          times: 0
+          startTime: 33
+        - configId: 914210
+          times: 0
+          startTime: 43626
+        - configId: 914211
+          times: 0
+          startTime: 43626
+        - configId: 911290
+          times: 0
+          startTime: 118668
+        - configId: 112046
+          times: 0
+          startTime: 124641
+        - configId: 112047
+          times: 0
+          startTime: 124641
+        - configId: 112048
+          times: 0
+          startTime: 124641
+        - configId: 112044
+          times: 0
+          startTime: 124641
+        - configId: 112045
+          times: 0
+          startTime: 124773
+        buff_marks: type=float64, shape=(0,)
+      level: 4
+      exp: 70
+      money: 176
+      revive_time: 0
+      kill_cnt: 3
+      dead_cnt: 0
+      assist_cnt: 0
+      money_cnt: 2056
+      total_hurt: 22196
+      total_hurt_to_hero: 8815
+      total_be_hurt_by_hero: 0
+      passive_skill:
+      - passive_skillid: 11290
+        cooldown: 0
+      - passive_skillid: 11200
+        cooldown: 0
+      real_cmd: type=float64, shape=(0,)
+      is_in_grass: false
+      take_hurt_infos: type=float64, shape=(0,)
+    - player_id: 32
+      config_id: 133
+      runtime_id: 13
+      actor_type: 0
+      sub_type: 0
+      camp: 2
+      behav_mode: 1
+      location:
+        x: 607
+        y: 48
+        z: -167
+      forward:
+        x: 277
+        y: 0
+        z: -961
+      hp: 0
+      max_hp: 3418
+      abilities: type=bool, shape=(46,)
+      attack_range: 8000
+      attack_target: 0
+      kill_income: 105
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 7000
+      phy_atk: 272
+      phy_def: 112
+      mgc_atk: 0
+      mgc_def: 58
+      mov_spd: 3816
+      atk_spd: 800
+      ep: 535
+      max_ep: 535
+      hp_recover: 41
+      ep_recover: 16
+      phy_armor_hurt: 64
+      mgc_armor_hurt: 0
+      crit_rate: 1600
+      crit_effe: 10000
+      phy_vamp: 640
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      skill_state:
+        slot_states:
+        - configId: 13300
+          slot_type: 0
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 825
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 13310
+          slot_type: 1
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 8000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 13320
+          slot_type: 2
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 14000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 13330
+          slot_type: 3
+          level: 0
+          usable: false
+          cooldown: 0
+          cooldown_max: 24000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90003
+          slot_type: 5
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 80110
+          slot_type: 6
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 60000
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+        - configId: 90005
+          slot_type: 7
+          level: 1
+          usable: false
+          cooldown: 0
+          cooldown_max: 0
+          usedTimes: 0
+          hitHeroTimes: 0
+          succUsedInFrame: 0
+          nextConfigID: 0
+          comboEffectTime: 0
+      equip_state:
+        equips:
+        - configId: 1121
+          buyPrice: 910
+          amount: 1
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+        - configId: 0
+          buyPrice: 0
+          amount: 0
+          active_skill: type=float64, shape=(0,)
+          passive_skill: type=float64, shape=(0,)
+      buff_state:
+        buff_skills:
+        - configId: 133001
+          times: 0
+          startTime: 33
+        buff_marks: type=float64, shape=(0,)
+      level: 2
+      exp: 231
+      money: 57
+      revive_time: 3
+      kill_cnt: 0
+      dead_cnt: 3
+      assist_cnt: 0
+      money_cnt: 967
+      total_hurt: 0
+      total_hurt_to_hero: 0
+      total_be_hurt_by_hero: 8815
+      passive_skill:
+      - passive_skillid: 13311
+        cooldown: 0
+      real_cmd: type=float64, shape=(0,)
+      is_in_grass: false
+      take_hurt_infos: type=float64, shape=(0,)
+    npc_states:
+    - config_id: 6804
+      runtime_id: 444
+      actor_type: 1
+      sub_type: 11
+      camp: 2
+      behav_mode: 6
+      location:
+        x: 24127
+        y: 48
+        z: 27243
+      forward:
+        x: -633
+        y: 0
+        z: -774
+      hp: 1683
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 0
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6803
+      runtime_id: 441
+      actor_type: 1
+      sub_type: 11
+      camp: 2
+      behav_mode: 6
+      location:
+        x: 21970
+        y: 48
+        z: 24776
+      forward:
+        x: -642
+        y: 0
+        z: -767
+      hp: 1847
+      max_hp: 1847
+      abilities: type=bool, shape=(46,)
+      attack_range: 1500
+      attack_target: 0
+      kill_income: 80
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 5500
+      phy_atk: 62
+      phy_def: 180
+      mgc_atk: 62
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6804
+      runtime_id: 334
+      actor_type: 1
+      sub_type: 11
+      camp: 2
+      behav_mode: 1
+      location:
+        x: 4184
+        y: 48
+        z: 7019
+      forward:
+        x: -189
+        y: 0
+        z: -982
+      hp: 0
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 319
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6801
+      runtime_id: 333
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: 3744
+        y: 48
+        z: 2238
+      forward:
+        x: 762
+        y: 0
+        z: 647
+      hp: 1683
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 0
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6804
+      runtime_id: 328
+      actor_type: 1
+      sub_type: 11
+      camp: 2
+      behav_mode: 1
+      location:
+        x: 5144
+        y: 48
+        z: 7024
+      forward:
+        x: -747
+        y: 0
+        z: -665
+      hp: 0
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 319
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 6801
+      runtime_id: 327
+      actor_type: 1
+      sub_type: 11
+      camp: 1
+      behav_mode: 6
+      location:
+        x: 1856
+        y: 48
+        z: 1936
+      forward:
+        x: 820
+        y: 0
+        z: 573
+      hp: 1683
+      max_hp: 1683
+      abilities: type=bool, shape=(46,)
+      attack_range: 7000
+      attack_target: 0
+      kill_income: 49
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8500
+      phy_atk: 93
+      phy_def: 180
+      mgc_atk: 93
+      mgc_def: 0
+      mov_spd: 3500
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1114
+      runtime_id: 16
+      actor_type: 2
+      sub_type: 24
+      camp: 2
+      behav_mode: 5
+      location:
+        x: 31250
+        y: 0
+        z: 31350
+      forward:
+        x: 707
+        y: 0
+        z: -707
+      hp: 9000
+      max_hp: 9000
+      abilities: type=bool, shape=(46,)
+      attack_range: 12000
+      attack_target: 0
+      kill_income: 0
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 9300
+      phy_atk: 562
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1112
+      runtime_id: 15
+      actor_type: 2
+      sub_type: 21
+      camp: 2
+      behav_mode: 5
+      location:
+        x: 13131
+        y: 0
+        z: 13258
+      forward:
+        x: 707
+        y: 0
+        z: -707
+      hp: 11672
+      max_hp: 12000
+      abilities: type=bool, shape=(46,)
+      attack_range: 8800
+      attack_target: 0
+      kill_income: 50
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8800
+      phy_atk: 480
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1111
+      runtime_id: 14
+      actor_type: 2
+      sub_type: 21
+      camp: 1
+      behav_mode: 5
+      location:
+        x: -13138
+        y: 0
+        z: -12940
+      forward:
+        x: -707
+        y: 0
+        z: 707
+      hp: 12000
+      max_hp: 12000
+      abilities: type=bool, shape=(46,)
+      attack_range: 8800
+      attack_target: 0
+      kill_income: 50
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8800
+      phy_atk: 480
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 1113
+      runtime_id: 8
+      actor_type: 2
+      sub_type: 24
+      camp: 1
+      behav_mode: 5
+      location:
+        x: -31310
+        y: 50
+        z: -31120
+      forward:
+        x: 0
+        y: 0
+        z: 1000
+      hp: 9000
+      max_hp: 9000
+      abilities: type=bool, shape=(46,)
+      attack_range: 12000
+      attack_target: 0
+      kill_income: 0
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 9300
+      phy_atk: 562
+      phy_def: 200
+      mgc_atk: 0
+      mgc_def: 200
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 46
+      runtime_id: 7
+      actor_type: 2
+      sub_type: 23
+      camp: 2
+      behav_mode: 5
+      location:
+        x: 45785
+        y: 1120
+        z: 45856
+      forward:
+        x: 0
+        y: 0
+        z: -1000
+      hp: 6000
+      max_hp: 6000
+      abilities: type=bool, shape=(46,)
+      attack_range: 13000
+      attack_target: 0
+      kill_income: 164
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8000
+      phy_atk: 9999
+      phy_def: 0
+      mgc_atk: 0
+      mgc_def: 0
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    - config_id: 44
+      runtime_id: 2
+      actor_type: 2
+      sub_type: 23
+      camp: 1
+      behav_mode: 5
+      location:
+        x: -45396
+        y: 1120
+        z: -45467
+      forward:
+        x: 0
+        y: 0
+        z: 1000
+      hp: 6000
+      max_hp: 6000
+      abilities: type=bool, shape=(46,)
+      attack_range: 13000
+      attack_target: 0
+      kill_income: 164
+      hit_target_info: type=float64, shape=(0,)
+      camp_visible: type=bool, shape=(2,)
+      sight_area: 8000
+      phy_atk: 9999
+      phy_def: 0
+      mgc_atk: 0
+      mgc_def: 0
+      mov_spd: 5000
+      atk_spd: 0
+      ep: 0
+      max_ep: 0
+      hp_recover: 0
+      ep_recover: 0
+      phy_armor_hurt: 0
+      mgc_armor_hurt: 0
+      crit_rate: 0
+      crit_effe: 0
+      phy_vamp: 0
+      mgc_vamp: 0
+      cd_reduce: 0
+      ctrl_reduce: 0
+      buff_state:
+        buff_skills: type=float64, shape=(0,)
+        buff_marks: type=float64, shape=(0,)
+      hurt_hero_info: type=float64, shape=(0,)
+    bullets:
+    - runtime_id: 445
+      camp: 1
+      source_actor: 6
+      slot_type: 3
+      skill_id: 0
+      location:
+        x: -805
+        y: 48
+        z: -911
+    cakes:
+    - configId: 5
+      collider:
+        location:
+          x: 15340
+          y: 48
+          z: 15100
+        radius: 0
+    - configId: 5
+      collider:
+        location:
+          x: -15220
+          y: 48
+          z: -15120
+        radius: 0
+    frame_action:
+      dead_action: type=float64, shape=(0,)
+    map_state: true

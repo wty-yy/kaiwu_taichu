@@ -1,14 +1,19 @@
-# 开悟2026比赛
+# 开悟 2026 比赛
 > 本仓库同时包含王者和四足赛道的比赛代码
 
-| 仓库名 | 介绍 | 名次 | 队伍名称 |
+| 仓库名 | 介绍 | 成绩 / 名次 | 队伍名称 |
 | - | - | - | - |
 | [`hok_prelim`](./hok_prelim/) | 王者初赛 | 17/242 | outsiders |
 | [`rob_prelim`](./rob_prelim/) | 四足初赛 | 6/72 | 太初 |
+| [`hok_semi`](./hok_semi/) | 王者复赛（1v1 西部区域赛） | [第一名（西部区域赛）](./hok_semi/assets/hok_semi_rank.jpg) | outsiders |
+| [`hok_final`](./hok_final/) | 王者决赛（3v3 人机协作全国总决赛） | [第二名（全国一等奖）](./hok_final/assets/hok_final_rank.jpg) | outsiders |
 
-- `hok_prelim`: 智能体赛道代码
-- `rob_prelim`: 机器人赛道代码
-> 在腾讯开悟客户端中选择工作路径分别为`/path/to/your/hok_prelim`和`/path/to/your/rob_prelim`即可
+- `hok_prelim`: 智能体赛道初赛代码
+- `hok_semi`: 智能体赛道 1v1 复赛代码（含召唤师技能适配、4008 维实体观测与共享网络）
+- `hok_final`: 智能体赛道 3v3 人机协作总决赛代码（含共享观测压缩解压、跨英雄特征共享、团队级协作指令头与完整奖励设计）
+- `rob_prelim`: 机器人赛道初赛代码
+
+> 在腾讯开悟客户端中选择对应工作路径（如 `/path/to/your/hok_final`、`/path/to/your/hok_semi` 等）即可直接加载训练与验证。
 
 
 ## 之前几届
